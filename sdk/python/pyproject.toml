@@ -1,7 +1,7 @@
 [project]
 name = "nodnay"
 version = "1.0.0rc1"
-description = "NodNay SDK: your AI agent shows what it is about to do, and waits for a yes when it matters."
+description = "AI agents inhabit the apps you use daily. Working on your behalf or not, each is one wrong step away from a payment, an email or a delete you did not agree to. NodNay stops that by giving end users continuous control on their phones and developers auditable traces. No yes, no action."
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
 

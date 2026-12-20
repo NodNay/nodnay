@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/nodnay-mark.svg" width="72" alt=""></p>
 <h1 align="center">NodNay</h1>
-<p align="center"><b>AI asks. You nod or nay.</b><br>Your agent says what it is about to do. The person it acts for says yes or no, on their phone.</p>
+<p align="center"><b>AI asks. You nod or nay.</b><br>AI agents inhabit the apps you use daily. Working on your behalf or not, each is one wrong step away from a payment, an email or a delete you did not agree to. NodNay stops that by giving end users continuous control on their phones and developers auditable traces.<br><b>No yes, no action.</b></p>
 
 ## Start in five minutes
 
