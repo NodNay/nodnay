@@ -1,0 +1,12 @@
+# NodNay
+
+> NodNay puts a person's yes or no between an AI agent and what it does for them. Connect by MCP at https://api.nodnay.ai/mcp, declare what the agent can do, ask before each action that matters, follow the answer: go, wait or stop.
+
+- [Start](README.md): keys, MCP settings, the skill
+- [Try it on yourself](docs/try.md)
+- [MCP tools](docs/mcp.md): the four tools and what they answer
+- [SDK](docs/sdk.md): JavaScript and Python
+- [API](docs/api.md): plain HTTPS
+- [Levels](docs/levels.md): what waits for a person
+- [Get found](docs/listing.md): name, picture and one line
+- [Skill](skills/nodnay/SKILL.md): when and how to ask

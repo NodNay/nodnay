@@ -1,0 +1,17 @@
+[project]
+name = "nodnay"
+version = "1.0.0rc1"
+description = "NodNay SDK: your AI agent shows what it is about to do, and waits for a yes when it matters."
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://nodnay.com"
+Repository = "https://github.com/nodnay/nodnay"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["nodnay*"]

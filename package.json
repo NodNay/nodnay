@@ -1,0 +1,20 @@
+{
+  "name": "nodnay",
+  "version": "1.0.0-preview.1",
+  "description": "Your AI agent says what it is about to do, and waits for a person's yes when it matters.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./sdk/js/index.mjs",
+  "types": "./sdk/js/index.d.ts",
+  "exports": {
+    ".": { "types": "./sdk/js/index.d.ts", "import": "./sdk/js/index.mjs" },
+    "./openai": "./sdk/js/adapters/openai.mjs",
+    "./anthropic": "./sdk/js/adapters/anthropic.mjs",
+    "./gemini": "./sdk/js/adapters/gemini.mjs"
+  },
+  "files": ["sdk/js", "skills", "LICENSE", "NOTICE", "README.md"],
+  "scripts": { "test": "node --test tests/" },
+  "engines": { "node": ">=18" },
+  "homepage": "https://nodnay.com",
+  "repository": { "type": "git", "url": "https://github.com/nodnay/nodnay" }
+}
