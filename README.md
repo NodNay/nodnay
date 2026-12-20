@@ -4,7 +4,7 @@
 
 ## Start in five minutes
 
-**1. Get your keys.** Sign in at [nodnay.com/govern/onboarding](https://nodnay.com/govern/onboarding), choose *Connect an AI*, and give your product a name and an address. It is free for public products.
+**1. Get your keys.** Sign in at [nodnay.com/discern/onboarding](https://nodnay.com/discern/onboarding), choose *Register a solution*, and give your product a name and an address. It is free for public products.
 
 **2. Paste this into your agent** (Claude Code, Cursor, or any MCP client). NodNay shows it to you with your keys already inside:
 
